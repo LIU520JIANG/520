@@ -1,0 +1,427 @@
+{
+  "timestamp": "2026-03-23T01:22:01.822706",
+  "source_experiment": "exp3_rf_reallead_main",
+  "paper_alignment": {
+    "core_idea": "The paper optimizes seizure-prediction performance together with patient comfort, while automatically searching for patient-specific pre-ictal periods.",
+    "comfort_definition": "Patient comfort is improved by using fewer electrodes and concentrating them in fewer lobes.",
+    "comfort_summary": "The paper reports that 68/93 patients used three electrodes and 86/93 used two lobes in the modal solution.",
+    "performance_summary": "The MOEA achieved above-chance performance for 32% of patients, which supports per-patient heterogeneity."
+  },
+  "patients": [
+    {
+      "patient_id": "chb01",
+      "params": {
+        "clf_threshold": 0.44999999999999996,
+        "fp_threshold": 0.8,
+        "fp_window": 7
+      },
+      "validation_choice": {
+        "clf_threshold": 0.44999999999999996,
+        "fp_threshold": 0.8,
+        "fp_window": 7,
+        "specificity": 0.9999999999975,
+        "event_sensitivity": 1.0,
+        "event_far": 0.0
+      },
+      "test_results": {
+        "specificity": 1.0,
+        "comfort": 0.8,
+        "auc": 0.7879,
+        "event_sensitivity": 0.0,
+        "event_far": 0.0
+      },
+      "selected_leads": [
+        "FP2-F8",
+        "FP2-F8",
+        "FP1-F3",
+        "FP2-F8",
+        "FP1-F7"
+      ],
+      "unique_leads": [
+        "FP2-F8",
+        "FP1-F3",
+        "FP1-F7"
+      ],
+      "unique_lead_count": 3,
+      "dominant_lobe": "frontal",
+      "occupied_lobes": [
+        "frontal"
+      ],
+      "occupied_lobe_count": 1,
+      "dominant_lobe_ratio": 1.0,
+      "lobe_counts": {
+        "frontal": 5
+      },
+      "window_lengths": [
+        10,
+        10,
+        20,
+        20,
+        30
+      ],
+      "window_mean": 18.0,
+      "window_std": 7.483314773547883,
+      "feature_group_ids": [
+        4,
+        2,
+        1,
+        1,
+        4
+      ],
+      "feature_groups": [
+        "Stat+NSD",
+        "Spectral",
+        "NSD",
+        "NSD",
+        "Stat+NSD"
+      ],
+      "feature_group_counter": {
+        "Stat+NSD": 2,
+        "Spectral": 1,
+        "NSD": 2
+      },
+      "feature_dimension_total": 50,
+      "preictal_minutes": null,
+      "has_preictal_from_main_output": false,
+      "performance_score": 0.6607277289836888,
+      "alerting_status": "missed",
+      "performance_tier": "stronger"
+    },
+    {
+      "patient_id": "chb03",
+      "params": {
+        "clf_threshold": 0.8499999999999999,
+        "fp_threshold": 0.4,
+        "fp_window": 1
+      },
+      "validation_choice": {
+        "clf_threshold": 0.8499999999999999,
+        "fp_threshold": 0.4,
+        "fp_window": 1,
+        "specificity": 0.9999999999979999,
+        "event_sensitivity": 1.0,
+        "event_far": 0.0
+      },
+      "test_results": {
+        "specificity": 0.9845,
+        "comfort": 0.8,
+        "auc": 0.6162,
+        "event_sensitivity": 1.0,
+        "event_far": 3.7209
+      },
+      "selected_leads": [
+        "FP2-F8",
+        "FP2-F4",
+        "F4-C4",
+        "F3-C3",
+        "FP2-F8"
+      ],
+      "unique_leads": [
+        "FP2-F8",
+        "FP2-F4",
+        "F4-C4",
+        "F3-C3"
+      ],
+      "unique_lead_count": 4,
+      "dominant_lobe": "frontal",
+      "occupied_lobes": [
+        "frontal"
+      ],
+      "occupied_lobe_count": 1,
+      "dominant_lobe_ratio": 1.0,
+      "lobe_counts": {
+        "frontal": 5
+      },
+      "window_lengths": [
+        30,
+        30,
+        20,
+        10,
+        30
+      ],
+      "window_mean": 24.0,
+      "window_std": 8.0,
+      "feature_group_ids": [
+        3,
+        0,
+        2,
+        7,
+        5
+      ],
+      "feature_groups": [
+        "Wavelet",
+        "Statistical",
+        "Spectral",
+        "All",
+        "NSD+Spectral"
+      ],
+      "feature_group_counter": {
+        "Wavelet": 1,
+        "Statistical": 1,
+        "Spectral": 1,
+        "All": 1,
+        "NSD+Spectral": 1
+      },
+      "feature_dimension_total": 62,
+      "preictal_minutes": null,
+      "has_preictal_from_main_output": false,
+      "performance_score": 0.5030112923462986,
+      "alerting_status": "detected",
+      "performance_tier": "weaker"
+    },
+    {
+      "patient_id": "chb04",
+      "params": {
+        "clf_threshold": 0.35,
+        "fp_threshold": 0.5,
+        "fp_window": 7
+      },
+      "validation_choice": {
+        "clf_threshold": 0.35,
+        "fp_threshold": 0.5,
+        "fp_window": 7,
+        "specificity": 0.9999999999973683,
+        "event_sensitivity": 1.0,
+        "event_far": 0.0
+      },
+      "test_results": {
+        "specificity": 1.0,
+        "comfort": 0.8,
+        "auc": 0.7097,
+        "event_sensitivity": 0.0,
+        "event_far": 0.0
+      },
+      "selected_leads": [
+        "P7-T7",
+        "FT9-FT10",
+        "F7-T7",
+        "T7-P7",
+        "T7-FT9"
+      ],
+      "unique_leads": [
+        "P7-T7",
+        "FT9-FT10",
+        "F7-T7",
+        "T7-P7",
+        "T7-FT9"
+      ],
+      "unique_lead_count": 5,
+      "dominant_lobe": "temporal",
+      "occupied_lobes": [
+        "frontal",
+        "temporal"
+      ],
+      "occupied_lobe_count": 2,
+      "dominant_lobe_ratio": 0.6,
+      "lobe_counts": {
+        "temporal": 3,
+        "frontal": 2
+      },
+      "window_lengths": [
+        10,
+        30,
+        20,
+        20,
+        10
+      ],
+      "window_mean": 18.0,
+      "window_std": 7.483314773547883,
+      "feature_group_ids": [
+        5,
+        2,
+        0,
+        4,
+        5
+      ],
+      "feature_groups": [
+        "NSD+Spectral",
+        "Spectral",
+        "Statistical",
+        "Stat+NSD",
+        "NSD+Spectral"
+      ],
+      "feature_group_counter": {
+        "NSD+Spectral": 2,
+        "Spectral": 1,
+        "Statistical": 1,
+        "Stat+NSD": 1
+      },
+      "feature_dimension_total": 62,
+      "preictal_minutes": null,
+      "has_preictal_from_main_output": false,
+      "performance_score": 0.6116687578419071,
+      "alerting_status": "missed",
+      "performance_tier": "weaker"
+    },
+    {
+      "patient_id": "chb05",
+      "params": {
+        "clf_threshold": 0.7,
+        "fp_threshold": 0.8,
+        "fp_window": 7
+      },
+      "validation_choice": {
+        "clf_threshold": 0.7,
+        "fp_threshold": 0.8,
+        "fp_window": 7,
+        "specificity": 0.9999999999987804,
+        "event_sensitivity": 1.0,
+        "event_far": 0.0
+      },
+      "test_results": {
+        "specificity": 1.0,
+        "comfort": 0.8,
+        "auc": 0.8505,
+        "event_sensitivity": 1.0,
+        "event_far": 0.0
+      },
+      "selected_leads": [
+        "C4-P4",
+        "FZ-CZ",
+        "C3-P3",
+        "C3-P3",
+        "C4-P4"
+      ],
+      "unique_leads": [
+        "C4-P4",
+        "FZ-CZ",
+        "C3-P3"
+      ],
+      "unique_lead_count": 3,
+      "dominant_lobe": "central",
+      "occupied_lobes": [
+        "central",
+        "frontal"
+      ],
+      "occupied_lobe_count": 2,
+      "dominant_lobe_ratio": 0.8,
+      "lobe_counts": {
+        "central": 4,
+        "frontal": 1
+      },
+      "window_lengths": [
+        10,
+        40,
+        30,
+        30,
+        20
+      ],
+      "window_mean": 26.0,
+      "window_std": 10.198039027185569,
+      "feature_group_ids": [
+        6,
+        3,
+        6,
+        1,
+        2
+      ],
+      "feature_groups": [
+        "Spectral+Wavelet",
+        "Wavelet",
+        "Spectral+Wavelet",
+        "NSD",
+        "Spectral"
+      ],
+      "feature_group_counter": {
+        "Spectral+Wavelet": 2,
+        "Wavelet": 1,
+        "NSD": 1,
+        "Spectral": 1
+      },
+      "feature_dimension_total": 50,
+      "preictal_minutes": null,
+      "has_preictal_from_main_output": false,
+      "performance_score": 1.0,
+      "alerting_status": "detected",
+      "performance_tier": "stronger"
+    },
+    {
+      "patient_id": "chb06",
+      "params": {
+        "clf_threshold": 0.7,
+        "fp_threshold": 0.5,
+        "fp_window": 7
+      },
+      "validation_choice": {
+        "clf_threshold": 0.7,
+        "fp_threshold": 0.5,
+        "fp_window": 7,
+        "specificity": 0.9999999999987179,
+        "event_sensitivity": 0.0,
+        "event_far": 0.0
+      },
+      "test_results": {
+        "specificity": 1.0,
+        "comfort": 0.6,
+        "auc": 0.452,
+        "event_sensitivity": 0.5,
+        "event_far": 1.9355
+      },
+      "selected_leads": [
+        "P4-O2",
+        "FZ-CZ",
+        "CZ-PZ",
+        "P8-O2",
+        "CZ-PZ"
+      ],
+      "unique_leads": [
+        "P4-O2",
+        "FZ-CZ",
+        "CZ-PZ",
+        "P8-O2"
+      ],
+      "unique_lead_count": 4,
+      "dominant_lobe": "central",
+      "occupied_lobes": [
+        "central",
+        "frontal",
+        "parietal"
+      ],
+      "occupied_lobe_count": 3,
+      "dominant_lobe_ratio": 0.4,
+      "lobe_counts": {
+        "parietal": 2,
+        "frontal": 1,
+        "central": 2
+      },
+      "window_lengths": [
+        30,
+        40,
+        10,
+        10,
+        30
+      ],
+      "window_mean": 24.0,
+      "window_std": 12.0,
+      "feature_group_ids": [
+        0,
+        2,
+        2,
+        0,
+        7
+      ],
+      "feature_groups": [
+        "Statistical",
+        "Spectral",
+        "Spectral",
+        "Statistical",
+        "All"
+      ],
+      "feature_group_counter": {
+        "Statistical": 2,
+        "Spectral": 2,
+        "All": 1
+      },
+      "feature_dimension_total": 54,
+      "preictal_minutes": null,
+      "has_preictal_from_main_output": false,
+      "performance_score": 0.39596602972399153,
+      "alerting_status": "detected",
+      "performance_tier": "weaker"
+    }
+  ],
+  "limitations": [
+    "Current main outputs do not persist the decoded pre-ictal period, so this script cannot reproduce the paper's pre-ictal mode analysis yet.",
+    "Performance tiers are based on the available test metrics in this project, not on surrogate-validation statistics from the paper."
+  ]
+}

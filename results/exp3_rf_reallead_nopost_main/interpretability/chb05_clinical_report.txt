@@ -1,0 +1,18 @@
+Patient: chb05
+Selected leads: ['P3-O1', 'P4-O2', 'P8-O2', 'P7-O1', 'P8-O2']
+Unique leads: ['P3-O1', 'P4-O2', 'P8-O2', 'P7-O1']
+Dominant lobe: parietal
+Windows (s): [10, 20, 30, 20, 30]
+Feature groups: [7, 0, 4, 5, 5]
+
+Text interpretation:
+- This patient-specific solution retained 4 unique bipolar leads.
+- The dominant lobe is parietal, suggesting the selected solution concentrates on that region.
+- Labels in the topomap are drawn at the midpoint of each bipolar lead, not at a single 10-20 electrode.
+
+Primary metrics:
+- Specificity: 0.8947
+- Comfort: 0.8000
+- AUC: 0.8767
+- Event sensitivity: 1.0000
+- Event FAR (/h): 9.4737

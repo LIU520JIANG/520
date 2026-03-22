@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-03-22T21:44:20.993157",
+  "tuning_patients": [
+    "chb07",
+    "chb08",
+    "chb09",
+    "chb10",
+    "chb11"
+  ],
+  "excluded_main_report_patients": [
+    "chb01",
+    "chb03",
+    "chb04",
+    "chb05",
+    "chb06"
+  ],
+  "best_method": "Differential Evolution",
+  "clf_threshold": 0.5485,
+  "fp_threshold": 0.6627,
+  "fp_window": 6,
+  "avg_event_sensitivity": 1.0,
+  "avg_event_far": 3.7281,
+  "avg_sample_specificity": 0.6686,
+  "composite_score": 0.6166,
+  "all_methods": {
+    "Grid Search": {
+      "best_event_sensitivity": 1.0,
+      "best_event_far": 4.2498,
+      "best_sample_specificity": 0.7093,
+      "best_score": 0.6154,
+      "n_evals": 360,
+      "time_sec": 1.34
+    },
+    "Random Search": {
+      "best_event_sensitivity": 1.0,
+      "best_event_far": 4.2498,
+      "best_sample_specificity": 0.7071,
+      "best_score": 0.6152,
+      "n_evals": 500,
+      "time_sec": 1.84
+    },
+    "Differential Evolution": {
+      "best_event_sensitivity": 1.0,
+      "best_event_far": 3.7281,
+      "best_sample_specificity": 0.6686,
+      "best_score": 0.6166,
+      "n_evals": 934,
+      "time_sec": 3.55
+    }
+  }
+}

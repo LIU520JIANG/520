@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-03-21T19:33:00.296589",
+  "experiment": "no_postprocess_ablation",
+  "results": [
+    {
+      "patient_id": "chb01",
+      "test_results": {
+        "sensitivity": 0.27096774193530915,
+        "specificity": 0.9804216867468403,
+        "comfort": 0.8,
+        "auc": 0.9309123591138748,
+        "event_far": 1.8072289156626506,
+        "event_lead": 13.0
+      }
+    },
+    {
+      "patient_id": "chb03",
+      "test_results": {
+        "sensitivity": 0.9221311475406058,
+        "specificity": 0.8954607977990514,
+        "comfort": 0.8,
+        "auc": 0.957798723701716,
+        "event_far": 6.932599724896836,
+        "event_lead": 29.0
+      }
+    },
+    {
+      "patient_id": "chb04",
+      "test_results": {
+        "sensitivity": 0.5079365079361048,
+        "specificity": 0.7671410090555282,
+        "comfort": 0.8,
+        "auc": 0.7392502926138114,
+        "event_far": 31.668822768434673,
+        "event_lead": 29.0
+      }
+    },
+    {
+      "patient_id": "chb05",
+      "test_results": {
+        "sensitivity": 0.8124999999993653,
+        "specificity": 0.7106824925814968,
+        "comfort": 0.8,
+        "auc": 0.8476968193620178,
+        "event_far": 7.12166172106825,
+        "event_lead": 28.75
+      }
+    },
+    {
+      "patient_id": "chb06",
+      "test_results": {
+        "sensitivity": 0.9090909090905335,
+        "specificity": 0.2857142857142465,
+        "comfort": 0.8,
+        "auc": 0.6628712196894015,
+        "event_far": 39.89010989010989,
+        "event_lead": 28.625
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-03-21T17:41:06.879448",
+  "patients_used": [
+    "chb01",
+    "chb03",
+    "chb04",
+    "chb05",
+    "chb06"
+  ],
+  "best_method": "Differential Evolution",
+  "clf_threshold": 0.3856,
+  "fp_threshold": 0.323,
+  "fp_window": 5,
+  "avg_sensitivity": 0.7554,
+  "avg_specificity": 0.6765,
+  "balance_score": 0.6975,
+  "all_methods": {
+    "Grid Search": {
+      "best_sens": 0.7241,
+      "best_spec": 0.6867,
+      "best_score": 0.6876,
+      "n_evals": 360,
+      "time_sec": 1.43
+    },
+    "Random Search": {
+      "best_sens": 0.7948,
+      "best_spec": 0.626,
+      "best_score": 0.688,
+      "n_evals": 500,
+      "time_sec": 1.84
+    },
+    "Differential Evolution": {
+      "best_sens": 0.7554,
+      "best_spec": 0.6765,
+      "best_score": 0.6975,
+      "n_evals": 874,
+      "time_sec": 3.05
+    }
+  }
+}

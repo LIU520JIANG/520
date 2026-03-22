@@ -1,0 +1,18 @@
+Patient: chb01
+Selected leads: ['FP2-F8', 'FP2-F8', 'FP1-F3', 'FP2-F8', 'FP1-F7']
+Unique leads: ['FP2-F8', 'FP1-F3', 'FP1-F7']
+Dominant lobe: frontal
+Windows (s): [10, 10, 20, 20, 30]
+Feature groups: [4, 2, 1, 1, 4]
+
+Text interpretation:
+- This patient-specific solution retained 3 unique bipolar leads.
+- The dominant lobe is frontal, suggesting the selected solution concentrates on that region.
+- Labels in the topomap are drawn at the midpoint of each bipolar lead, not at a single 10-20 electrode.
+
+Primary metrics:
+- Specificity: 1.0000
+- Comfort: 0.8000
+- AUC: 0.7879
+- Event sensitivity: 0.0000
+- Event FAR (/h): 0.0000

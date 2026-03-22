@@ -1,0 +1,135 @@
+{
+  "timestamp": "2026-03-22T20:46:00",
+  "experiment": "exp3_rf_reallead_main",
+  "patients": [
+    "chb01",
+    "chb03",
+    "chb04",
+    "chb05",
+    "chb06"
+  ],
+  "results": [
+    {
+      "patient_id": "chb01",
+      "params": {
+        "clf_threshold": 0.44999999999999996,
+        "fp_threshold": 0.8,
+        "fp_window": 7
+      },
+      "validation_choice": {
+        "clf_threshold": 0.44999999999999996,
+        "fp_threshold": 0.8,
+        "fp_window": 7,
+        "specificity": 0.9999999999975,
+        "event_sensitivity": 1.0,
+        "event_far": 0.0
+      },
+      "test_results": {
+        "specificity": 1.0,
+        "comfort": 0.8,
+        "auc": 0.7879,
+        "event_sensitivity": 0.0,
+        "event_far": 0.0
+      }
+    },
+    {
+      "patient_id": "chb03",
+      "params": {
+        "clf_threshold": 0.8499999999999999,
+        "fp_threshold": 0.4,
+        "fp_window": 1
+      },
+      "validation_choice": {
+        "clf_threshold": 0.8499999999999999,
+        "fp_threshold": 0.4,
+        "fp_window": 1,
+        "specificity": 0.9999999999979999,
+        "event_sensitivity": 1.0,
+        "event_far": 0.0
+      },
+      "test_results": {
+        "specificity": 0.9845,
+        "comfort": 0.8,
+        "auc": 0.6162,
+        "event_sensitivity": 1.0,
+        "event_far": 3.7209
+      }
+    },
+    {
+      "patient_id": "chb04",
+      "params": {
+        "clf_threshold": 0.35,
+        "fp_threshold": 0.5,
+        "fp_window": 7
+      },
+      "validation_choice": {
+        "clf_threshold": 0.35,
+        "fp_threshold": 0.5,
+        "fp_window": 7,
+        "specificity": 0.9999999999973683,
+        "event_sensitivity": 1.0,
+        "event_far": 0.0
+      },
+      "test_results": {
+        "specificity": 1.0,
+        "comfort": 0.8,
+        "auc": 0.7097,
+        "event_sensitivity": 0.0,
+        "event_far": 0.0
+      }
+    },
+    {
+      "patient_id": "chb05",
+      "params": {
+        "clf_threshold": 0.7,
+        "fp_threshold": 0.8,
+        "fp_window": 7
+      },
+      "validation_choice": {
+        "clf_threshold": 0.7,
+        "fp_threshold": 0.8,
+        "fp_window": 7,
+        "specificity": 0.9999999999987804,
+        "event_sensitivity": 1.0,
+        "event_far": 0.0
+      },
+      "test_results": {
+        "specificity": 1.0,
+        "comfort": 0.8,
+        "auc": 0.8505,
+        "event_sensitivity": 1.0,
+        "event_far": 0.0
+      }
+    },
+    {
+      "patient_id": "chb06",
+      "params": {
+        "clf_threshold": 0.7,
+        "fp_threshold": 0.5,
+        "fp_window": 7
+      },
+      "validation_choice": {
+        "clf_threshold": 0.7,
+        "fp_threshold": 0.5,
+        "fp_window": 7,
+        "specificity": 0.9999999999987179,
+        "event_sensitivity": 0.0,
+        "event_far": 0.0
+      },
+      "test_results": {
+        "specificity": 1.0,
+        "comfort": 0.6,
+        "auc": 0.452,
+        "event_sensitivity": 0.5,
+        "event_far": 1.9355
+      }
+    }
+  ],
+  "mean_results": {
+    "specificity": 0.9969,
+    "comfort": 0.76,
+    "auc": 0.68326,
+    "event_sensitivity": 0.5,
+    "event_far": 1.13128
+  }
+}

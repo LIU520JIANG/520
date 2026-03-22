@@ -1,0 +1,273 @@
+{
+  "timestamp": "2026-03-21T22:18:10.658253",
+  "patients": [
+    {
+      "patient_id": "chb01",
+      "electrodes": [
+        "F4",
+        "F8",
+        "FP1",
+        "FP1",
+        "T7"
+      ],
+      "window_lengths": [
+        10,
+        30,
+        20,
+        40,
+        20
+      ],
+      "feature_groups": [
+        5,
+        1,
+        1,
+        5,
+        5
+      ],
+      "preictal_periods": [
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "lobe_distribution": {
+        "frontal": 4,
+        "other": 1
+      },
+      "dominant_lobe": "frontal",
+      "total_feature_dims": 40,
+      "comfort": 0.6,
+      "validation_fitness": {
+        "sensitivity": 0.7272727272721262,
+        "specificity": 0.8461538461516764,
+        "comfort": 0.6
+      },
+      "unique_electrodes": [
+        "F8",
+        "FP1",
+        "T7",
+        "F4"
+      ],
+      "n_unique_electrodes": 4,
+      "avg_window_length": 24.0,
+      "window_length_std": 10.198039027185569,
+      "avg_preictal": 45.0
+    },
+    {
+      "patient_id": "chb03",
+      "electrodes": [
+        "F8",
+        "FP1",
+        "FP1",
+        "FP1",
+        "F8"
+      ],
+      "window_lengths": [
+        10,
+        10,
+        20,
+        40,
+        20
+      ],
+      "feature_groups": [
+        6,
+        1,
+        5,
+        3,
+        2
+      ],
+      "preictal_periods": [
+        55,
+        55,
+        55,
+        55,
+        55
+      ],
+      "lobe_distribution": {
+        "frontal": 5
+      },
+      "dominant_lobe": "frontal",
+      "total_feature_dims": 40,
+      "comfort": 0.8,
+      "validation_fitness": {
+        "sensitivity": 0.9837398373975742,
+        "specificity": 0.38461538461464495,
+        "comfort": 0.8
+      },
+      "unique_electrodes": [
+        "F8",
+        "FP1"
+      ],
+      "n_unique_electrodes": 2,
+      "avg_window_length": 20.0,
+      "window_length_std": 10.954451150103322,
+      "avg_preictal": 55.0
+    },
+    {
+      "patient_id": "chb04",
+      "electrodes": [
+        "F4",
+        "F7",
+        "FZ",
+        "F4",
+        "F4"
+      ],
+      "window_lengths": [
+        10,
+        10,
+        30,
+        20,
+        30
+      ],
+      "feature_groups": [
+        6,
+        3,
+        2,
+        2,
+        2
+      ],
+      "preictal_periods": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "lobe_distribution": {
+        "frontal": 5
+      },
+      "dominant_lobe": "frontal",
+      "total_feature_dims": 40,
+      "comfort": 0.8,
+      "validation_fitness": {
+        "sensitivity": 0.9579831932765058,
+        "specificity": 0.5749999999985624,
+        "comfort": 0.8
+      },
+      "unique_electrodes": [
+        "F7",
+        "FZ",
+        "F4"
+      ],
+      "n_unique_electrodes": 3,
+      "avg_window_length": 20.0,
+      "window_length_std": 8.94427190999916,
+      "avg_preictal": 50.0
+    },
+    {
+      "patient_id": "chb05",
+      "electrodes": [
+        "F8",
+        "FP2",
+        "F4",
+        "F3",
+        "FP1"
+      ],
+      "window_lengths": [
+        40,
+        30,
+        10,
+        30,
+        40
+      ],
+      "feature_groups": [
+        6,
+        2,
+        2,
+        1,
+        1
+      ],
+      "preictal_periods": [
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "lobe_distribution": {
+        "frontal": 5
+      },
+      "dominant_lobe": "frontal",
+      "total_feature_dims": 40,
+      "comfort": 0.8,
+      "validation_fitness": {
+        "sensitivity": 0.9843749999992311,
+        "specificity": 0.3827160493822436,
+        "comfort": 0.8
+      },
+      "unique_electrodes": [
+        "FP1",
+        "F8",
+        "F3",
+        "F4",
+        "FP2"
+      ],
+      "n_unique_electrodes": 5,
+      "avg_window_length": 30.0,
+      "window_length_std": 10.954451150103322,
+      "avg_preictal": 60.0
+    },
+    {
+      "patient_id": "chb06",
+      "electrodes": [
+        "FZ",
+        "F3",
+        "F4",
+        "F3",
+        "FP2"
+      ],
+      "window_lengths": [
+        30,
+        10,
+        10,
+        10,
+        10
+      ],
+      "feature_groups": [
+        0,
+        1,
+        5,
+        5,
+        2
+      ],
+      "preictal_periods": [
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "lobe_distribution": {
+        "frontal": 5
+      },
+      "dominant_lobe": "frontal",
+      "total_feature_dims": 40,
+      "comfort": 0.8,
+      "validation_fitness": {
+        "sensitivity": 0.9999999999991735,
+        "specificity": 0.0,
+        "comfort": 0.8
+      },
+      "unique_electrodes": [
+        "F3",
+        "FP2",
+        "F4",
+        "FZ"
+      ],
+      "n_unique_electrodes": 4,
+      "avg_window_length": 14.0,
+      "window_length_std": 8.0,
+      "avg_preictal": 45.0
+    }
+  ],
+  "success_patients": [
+    "chb01",
+    "chb03",
+    "chb05"
+  ],
+  "failure_patients": [
+    "chb04",
+    "chb06"
+  ]
+}

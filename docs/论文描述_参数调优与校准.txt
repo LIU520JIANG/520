@@ -1,0 +1,22 @@
+【调参实验（tune_params）描述】
+
+使用 Grid Search、Random Search、Differential Evolution 三种方法，
+在验证集上搜索最优后处理参数，得到全局最优 fp_threshold = 0.323。
+
+【exp3 / exp4 参数使用描述】
+
+fp_threshold 采用调参实验得到的全局最优值 0.323；
+clf_threshold 和 fp_window 在各患者验证集上独立校准，
+以保证特异度不低于 0.5。
+
+【参数来源汇总】
+
+fp_threshold  = 0.323        来源：tune_params 全局调参结果，直接使用
+clf_threshold = 每患者不同    来源：各患者验证集独立校准（搜索范围 0.20~0.80）
+fp_window     = 每患者不同    来源：各患者验证集独立校准（候选值 1/2/3/5）
+
+【校准约束条件】
+
+在验证集上，选取满足以下条件的最优阈值：
+  - Youden's J = 敏感度 + 特异度 - 1 最大
+  - 特异度 >= 0.5（防止 chb06 式的过高误报率）

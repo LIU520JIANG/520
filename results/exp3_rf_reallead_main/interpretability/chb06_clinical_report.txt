@@ -1,0 +1,18 @@
+Patient: chb06
+Selected leads: ['P4-O2', 'FZ-CZ', 'CZ-PZ', 'P8-O2', 'CZ-PZ']
+Unique leads: ['P4-O2', 'FZ-CZ', 'CZ-PZ', 'P8-O2']
+Dominant lobe: central
+Windows (s): [30, 40, 10, 10, 30]
+Feature groups: [0, 2, 2, 0, 7]
+
+Text interpretation:
+- This patient-specific solution retained 4 unique bipolar leads.
+- The dominant lobe is central, suggesting the selected solution concentrates on that region.
+- Labels in the topomap are drawn at the midpoint of each bipolar lead, not at a single 10-20 electrode.
+
+Primary metrics:
+- Specificity: 1.0000
+- Comfort: 0.6000
+- AUC: 0.4520
+- Event sensitivity: 0.5000
+- Event FAR (/h): 1.9355

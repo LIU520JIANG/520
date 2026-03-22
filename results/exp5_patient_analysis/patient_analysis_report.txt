@@ -1,0 +1,42 @@
+==============================================================================
+Patient-Specific Result Analysis (Aligned with exp3_rf_reallead_main)
+==============================================================================
+
+[1] Paper-aligned motivation
+- The paper optimizes seizure-prediction performance together with patient comfort, while automatically searching for patient-specific pre-ictal periods.
+- Patient comfort is improved by using fewer electrodes and concentrating them in fewer lobes.
+- The paper reports that 68/93 patients used three electrodes and 86/93 used two lobes in the modal solution.
+- The MOEA achieved above-chance performance for 32% of patients, which supports per-patient heterogeneity.
+
+[2] Cohort summary from the current main experiment
+- Patients analysed: ['chb01', 'chb03', 'chb04', 'chb05', 'chb06']
+- Mean specificity: 0.9969
+- Mean comfort: 0.7600
+- Mean AUC: 0.6833
+- Mean event sensitivity: 0.5000
+- Mean event FAR: 1.1313/h
+- Average unique leads per patient: 3.80
+- Average occupied lobes per patient: 1.80
+- Patients with detected seizure events: ['chb03', 'chb05', 'chb06']
+- Patients with missed seizure events: ['chb01', 'chb04']
+
+[3] Stronger vs weaker patient groups
+- Stronger tier: ['chb01', 'chb05']
+- Weaker tier: ['chb03', 'chb04', 'chb06']
+- Stronger tier mean event sensitivity: 0.500
+- Weaker tier mean event sensitivity: 0.500
+- Stronger tier mean event FAR: 0.000/h
+- Weaker tier mean event FAR: 1.885/h
+- Stronger tier mean unique leads: 3.00
+- Weaker tier mean unique leads: 4.33
+
+[4] Per-patient phenotype notes
+- chb01: tier=stronger, spec=1.000, auc=0.788, event_sens=0.000, event_far=0.000/h, comfort=0.800; unique_leads=['FP2-F8', 'FP1-F3', 'FP1-F7'], dominant_lobe=frontal, window_mean=18.0s, window_std=7.5s, top_feature_group=Stat+NSD
+- chb03: tier=weaker, spec=0.985, auc=0.616, event_sens=1.000, event_far=3.721/h, comfort=0.800; unique_leads=['FP2-F8', 'FP2-F4', 'F4-C4', 'F3-C3'], dominant_lobe=frontal, window_mean=24.0s, window_std=8.0s, top_feature_group=Wavelet
+- chb04: tier=weaker, spec=1.000, auc=0.710, event_sens=0.000, event_far=0.000/h, comfort=0.800; unique_leads=['P7-T7', 'FT9-FT10', 'F7-T7', 'T7-P7', 'T7-FT9'], dominant_lobe=temporal, window_mean=18.0s, window_std=7.5s, top_feature_group=NSD+Spectral
+- chb05: tier=stronger, spec=1.000, auc=0.851, event_sens=1.000, event_far=0.000/h, comfort=0.800; unique_leads=['C4-P4', 'FZ-CZ', 'C3-P3'], dominant_lobe=central, window_mean=26.0s, window_std=10.2s, top_feature_group=Spectral+Wavelet
+- chb06: tier=weaker, spec=1.000, auc=0.452, event_sens=0.500, event_far=1.935/h, comfort=0.600; unique_leads=['P4-O2', 'FZ-CZ', 'CZ-PZ', 'P8-O2'], dominant_lobe=central, window_mean=24.0s, window_std=12.0s, top_feature_group=Statistical
+
+[5] Current limitation
+- The present main results keep post-hoc clinical reports, but they do not persist the decoded pre-ictal period.
+- Therefore this analysis reproduces the paper's comfort/phenotype perspective, but not the pre-ictal mode histogram yet.

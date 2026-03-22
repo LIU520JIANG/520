@@ -1,0 +1,335 @@
+{
+  "timestamp": "2026-03-23T02:04:16.949597",
+  "source_main_experiment": "exp3_rf_reallead_main",
+  "patients": [
+    "chb01",
+    "chb03",
+    "chb04",
+    "chb05",
+    "chb06"
+  ],
+  "summary": {
+    "Ours (NSGA-II+RF)": {
+      "event_sensitivity": 0.5,
+      "specificity": 0.9969000000000001,
+      "auc": 0.6832600000000001,
+      "event_far": 1.1312799999999998,
+      "event_lead": 0.0
+    },
+    "RF (all features)": {
+      "event_sensitivity": 0.7,
+      "specificity": 0.9883846049221671,
+      "auc": 0.7102292747527461,
+      "event_far": 2.7876948184414525,
+      "event_lead": 17.55
+    },
+    "LR (all features)": {
+      "event_sensitivity": 0.9,
+      "specificity": 0.9831025826622206,
+      "auc": 0.5997533796999045,
+      "event_far": 4.055380160829681,
+      "event_lead": 21.35
+    },
+    "SVM (all features)": {
+      "event_sensitivity": 0.9,
+      "specificity": 0.9815521950653224,
+      "auc": 0.7092789566937758,
+      "event_far": 4.427473184085494,
+      "event_lead": 24.725
+    }
+  },
+  "per_patient": [
+    {
+      "patient_id": "chb01",
+      "RF_all_features": {
+        "specificity": 0.9999999999984848,
+        "auc": 0.8776148582600194,
+        "event_sensitivity": 1.0,
+        "event_far": 0.0,
+        "event_lead": 9.25,
+        "calibration": {
+          "clf_threshold": 0.5999999999999999,
+          "fp_threshold": 0.5,
+          "fp_window": 7,
+          "specificity": 0.9999999999973683,
+          "event_sensitivity": 1.0,
+          "event_far": 0.0,
+          "event_lead": 27.5
+        }
+      },
+      "LR_all_features": {
+        "specificity": 0.9999999999984848,
+        "auc": 0.5127077223851417,
+        "event_sensitivity": 1.0,
+        "event_far": 0.0,
+        "event_lead": 2.875,
+        "calibration": {
+          "clf_threshold": 0.35,
+          "fp_threshold": 0.4,
+          "fp_window": 1,
+          "specificity": 0.9999999999973683,
+          "event_sensitivity": 1.0,
+          "event_far": 0.0,
+          "event_lead": 26.5
+        }
+      },
+      "SVM_all_features": {
+        "specificity": 0.9999999999984848,
+        "auc": 0.8897360703812316,
+        "event_sensitivity": 0.5,
+        "event_far": 0.0,
+        "event_lead": 25.0,
+        "calibration": {
+          "clf_threshold": 0.8499999999999999,
+          "fp_threshold": 0.8,
+          "fp_window": 7,
+          "specificity": 0.9999999999973683,
+          "event_sensitivity": 1.0,
+          "event_far": 0.0,
+          "event_lead": 28.75
+        }
+      }
+    },
+    {
+      "patient_id": "chb03",
+      "RF_all_features": {
+        "specificity": 0.9844961240302447,
+        "auc": 0.6078599567924768,
+        "event_sensitivity": 0.5,
+        "event_far": 3.7209302325581395,
+        "event_lead": 26.5,
+        "calibration": {
+          "clf_threshold": 0.7499999999999999,
+          "fp_threshold": 0.6,
+          "fp_window": 7,
+          "specificity": 0.9999999999980392,
+          "event_sensitivity": 1.0,
+          "event_far": 0.0,
+          "event_lead": 29.25
+        }
+      },
+      "LR_all_features": {
+        "specificity": 0.9844961240302447,
+        "auc": 0.5321832507307155,
+        "event_sensitivity": 0.5,
+        "event_far": 3.7209302325581395,
+        "event_lead": 22.75,
+        "calibration": {
+          "clf_threshold": 0.35,
+          "fp_threshold": 0.5,
+          "fp_window": 7,
+          "specificity": 0.9803921568608227,
+          "event_sensitivity": 1.0,
+          "event_far": 4.705882352941177,
+          "event_lead": 24.25
+        }
+      },
+      "SVM_all_features": {
+        "specificity": 0.9767441860457545,
+        "auc": 0.6608527131782946,
+        "event_sensitivity": 1.0,
+        "event_far": 5.5813953488372094,
+        "event_lead": 25.875,
+        "calibration": {
+          "clf_threshold": 0.5999999999999999,
+          "fp_threshold": 0.4,
+          "fp_window": 3,
+          "specificity": 0.9999999999980392,
+          "event_sensitivity": 1.0,
+          "event_far": 0.0,
+          "event_lead": 1.75
+        }
+      }
+    },
+    {
+      "patient_id": "chb04",
+      "RF_all_features": {
+        "specificity": 0.970760233917561,
+        "auc": 0.6903369534948482,
+        "event_sensitivity": 1.0,
+        "event_far": 7.017543859649122,
+        "event_lead": 30.0,
+        "calibration": {
+          "clf_threshold": 0.35,
+          "fp_threshold": 0.4,
+          "fp_window": 3,
+          "specificity": 0.9999999999973683,
+          "event_sensitivity": 1.0,
+          "event_far": 0.0,
+          "event_lead": 25.75
+        }
+      },
+      "LR_all_features": {
+        "specificity": 0.9766081871339318,
+        "auc": 0.6678733871716329,
+        "event_sensitivity": 1.0,
+        "event_far": 5.614035087719298,
+        "event_lead": 24.5,
+        "calibration": {
+          "clf_threshold": 0.35,
+          "fp_threshold": 0.5,
+          "fp_window": 5,
+          "specificity": 0.9999999999973683,
+          "event_sensitivity": 1.0,
+          "event_far": 0.0,
+          "event_lead": 27.5
+        }
+      },
+      "SVM_all_features": {
+        "specificity": 0.9766081871339318,
+        "auc": 0.6806599832915623,
+        "event_sensitivity": 1.0,
+        "event_far": 5.614035087719298,
+        "event_lead": 24.75,
+        "calibration": {
+          "clf_threshold": 0.44999999999999996,
+          "fp_threshold": 0.7,
+          "fp_window": 5,
+          "specificity": 0.9999999999973683,
+          "event_sensitivity": 1.0,
+          "event_far": 0.0,
+          "event_lead": 27.0
+        }
+      }
+    },
+    {
+      "patient_id": "chb05",
+      "RF_all_features": {
+        "specificity": 0.9866666666653511,
+        "auc": 0.8957291666666666,
+        "event_sensitivity": 1.0,
+        "event_far": 3.2,
+        "event_lead": 22.0,
+        "calibration": {
+          "clf_threshold": 0.7999999999999998,
+          "fp_threshold": 0.8,
+          "fp_window": 7,
+          "specificity": 0.9999999999987804,
+          "event_sensitivity": 1.0,
+          "event_far": 0.0,
+          "event_lead": 21.75
+        }
+      },
+      "LR_all_features": {
+        "specificity": 0.9866666666653511,
+        "auc": 0.8736458333333333,
+        "event_sensitivity": 1.0,
+        "event_far": 3.2,
+        "event_lead": 30.5,
+        "calibration": {
+          "clf_threshold": 0.6499999999999999,
+          "fp_threshold": 0.8,
+          "fp_window": 7,
+          "specificity": 0.9878048780475758,
+          "event_sensitivity": 1.0,
+          "event_far": 2.926829268292683,
+          "event_lead": 24.0
+        }
+      },
+      "SVM_all_features": {
+        "specificity": 0.9866666666653511,
+        "auc": 0.8939583333333333,
+        "event_sensitivity": 1.0,
+        "event_far": 3.2,
+        "event_lead": 26.0,
+        "calibration": {
+          "clf_threshold": 0.8499999999999999,
+          "fp_threshold": 0.8,
+          "fp_window": 7,
+          "specificity": 0.9878048780475758,
+          "event_sensitivity": 1.0,
+          "event_far": 2.926829268292683,
+          "event_lead": 23.0
+        }
+      }
+    },
+    {
+      "patient_id": "chb06",
+      "RF_all_features": {
+        "specificity": 0.9999999999991935,
+        "auc": 0.47960543854972004,
+        "event_sensitivity": 0.0,
+        "event_far": 0.0,
+        "event_lead": 0.0,
+        "calibration": {
+          "clf_threshold": 0.8999999999999998,
+          "fp_threshold": 0.7,
+          "fp_window": 3,
+          "specificity": 0.9871794871782216,
+          "event_sensitivity": 0.0,
+          "event_far": 3.0769230769230766,
+          "event_lead": 0.0
+        }
+      },
+      "LR_all_features": {
+        "specificity": 0.9677419354830905,
+        "auc": 0.412356704878699,
+        "event_sensitivity": 1.0,
+        "event_far": 7.741935483870967,
+        "event_lead": 26.125,
+        "calibration": {
+          "clf_threshold": 0.35,
+          "fp_threshold": 0.4,
+          "fp_window": 1,
+          "specificity": 0.9743589743577251,
+          "event_sensitivity": 1.0,
+          "event_far": 6.153846153846153,
+          "event_lead": 22.75
+        }
+      },
+      "SVM_all_features": {
+        "specificity": 0.9677419354830905,
+        "auc": 0.4211876832844575,
+        "event_sensitivity": 1.0,
+        "event_far": 7.741935483870967,
+        "event_lead": 22.0,
+        "calibration": {
+          "clf_threshold": 0.8999999999999998,
+          "fp_threshold": 0.4,
+          "fp_window": 3,
+          "specificity": 0.9743589743577251,
+          "event_sensitivity": 1.0,
+          "event_far": 6.153846153846153,
+          "event_lead": 28.5
+        }
+      }
+    }
+  ],
+  "ours_per_patient": {
+    "chb01": {
+      "specificity": 1.0,
+      "comfort": 0.8,
+      "auc": 0.7879,
+      "event_sensitivity": 0.0,
+      "event_far": 0.0
+    },
+    "chb03": {
+      "specificity": 0.9845,
+      "comfort": 0.8,
+      "auc": 0.6162,
+      "event_sensitivity": 1.0,
+      "event_far": 3.7209
+    },
+    "chb04": {
+      "specificity": 1.0,
+      "comfort": 0.8,
+      "auc": 0.7097,
+      "event_sensitivity": 0.0,
+      "event_far": 0.0
+    },
+    "chb05": {
+      "specificity": 1.0,
+      "comfort": 0.8,
+      "auc": 0.8505,
+      "event_sensitivity": 1.0,
+      "event_far": 0.0
+    },
+    "chb06": {
+      "specificity": 1.0,
+      "comfort": 0.6,
+      "auc": 0.452,
+      "event_sensitivity": 0.5,
+      "event_far": 1.9355
+    }
+  }
+}

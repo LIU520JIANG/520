@@ -1,0 +1,18 @@
+Patient: chb06
+Selected leads: ['FT9-FT10', 'F8-T8', 'T8-P8', 'FT10-T8', 'T7-FT9']
+Unique leads: ['FT9-FT10', 'F8-T8', 'T8-P8', 'FT10-T8', 'T7-FT9']
+Dominant lobe: temporal
+Windows (s): [40, 10, 40, 30, 20]
+Feature groups: [3, 0, 3, 6, 4]
+
+Text interpretation:
+- This patient-specific solution retained 5 unique bipolar leads.
+- The dominant lobe is temporal, suggesting the selected solution concentrates on that region.
+- Labels in the topomap are drawn at the midpoint of each bipolar lead, not at a single 10-20 electrode.
+
+Primary metrics:
+- Specificity: 0.9839
+- Comfort: 0.8000
+- AUC: 0.4336
+- Event sensitivity: 1.0000
+- Event FAR (/h): 3.8710
